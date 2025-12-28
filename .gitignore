@@ -1,1 +1,16 @@
+# Node modules
 node_modules/
+
+# Build folders
+build/
+dist/
+
+# Parcel cache
+.parcel-cache/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
